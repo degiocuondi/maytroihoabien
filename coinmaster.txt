@@ -7855,7 +7855,7 @@
   },
   {
     "udid": "609AB68D-18FD-4ED2-8528-F21339065FBA",
-    "ten": "test.kip",
+    "ten": "test.skip",
     "ngaymua": "2026-11-30",
     "ngayhethan": "2026-12-01"
   }
