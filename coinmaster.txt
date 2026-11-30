@@ -7858,5 +7858,11 @@
     "ten": "test.skip",
     "ngaymua": "2026-11-30",
     "ngayhethan": "2026-12-01"
+  },
+  {
+    "udid": "70587E08-CBC4-424C-94EC-922F2743923E",
+    "ten": "Khải",
+    "ngaymua": "2026-11-30",
+    "ngayhethan": "2027-01-29"
   }
 ]
