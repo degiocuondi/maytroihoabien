@@ -6324,12 +6324,6 @@
     "ngayhethan": "2026-08-17"
   },
   {
-    "udid": "15FF4ED6-F16A-43CB-BD28-DF32EDAD5E11",
-    "ten": "Phạm Chinh.skip",
-    "ngaymua": "2026-07-18",
-    "ngayhethan": "2027-02-13"
-  },
-  {
     "udid": "4449974D-69A2-4223-BFD1-6D43649F0245",
     "ten": "Xị Cốm",
     "ngaymua": "2026-07-18",
