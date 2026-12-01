@@ -7867,8 +7867,8 @@
   },
   {
     "udid": "A2AD042A-0D20-4769-BFF8-ED3DC36F3A2E",
-    "ten": "Phạm Chính.skip",
+    "ten": "Phạm Chinh.skip",
     "ngaymua": "2026-12-01",
-    "ngayhethan": "2027-03-04"
+    "ngayhethan": "2027-02-01"
   }
 ]
