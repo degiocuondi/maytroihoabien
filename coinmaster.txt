@@ -7870,5 +7870,11 @@
     "ten": "Phạm Chinh.skip",
     "ngaymua": "2026-12-01",
     "ngayhethan": "2027-02-03"
+  },
+  {
+    "udid": "6AE9FE17-D6A1-4D25-9D91-B5359BE746FE",
+    "ten": "Út",
+    "ngaymua": "2026-12-01",
+    "ngayhethan": "2026-12-31"
   }
 ]
