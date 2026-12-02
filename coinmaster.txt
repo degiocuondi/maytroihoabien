@@ -7888,5 +7888,11 @@
     "ten": "Đức Anh",
     "ngaymua": "2026-12-01",
     "ngayhethan": "2026-12-31"
+  },
+  {
+    "udid": "C67A059B-CD19-444A-AA7D-C9C7A5AD25A9",
+    "ten": "Trường",
+    "ngaymua": "2026-12-02",
+    "ngayhethan": "2027-01-01"
   }
 ]
