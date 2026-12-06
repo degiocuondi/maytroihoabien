@@ -7633,9 +7633,9 @@
   },
   {
     "udid": "B49405FD-1A0C-4305-981B-BD7E9C6019C2",
-    "ten": "Thuỷ.skip",
+    "ten": "Thuỷ",
     "ngaymua": "2026-11-06",
-    "ngayhethan": "2026-12-06"
+    "ngayhethan": "2027-05-05"
   },
   {
     "udid": "E0396839-5410-407F-8BEA-1C0127A5A17B",
