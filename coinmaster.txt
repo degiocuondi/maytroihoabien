@@ -7918,5 +7918,11 @@
     "ten": "Tiến",
     "ngaymua": "2026-12-05",
     "ngayhethan": "2027-01-04"
+  },
+  {
+    "udid": "B4BE0897-B0F6-4FBE-BB5D-075FE1C12109",
+    "ten": "Lê Long.skip",
+    "ngaymua": "2026-12-06",
+    "ngayhethan": "2027-01-15"
   }
 ]
