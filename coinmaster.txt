@@ -7924,5 +7924,11 @@
     "ten": "Lê Long.skip",
     "ngaymua": "2026-12-06",
     "ngayhethan": "2027-01-18"
+  },
+  {
+    "udid": "159347EB-FAE7-4337-8D6F-DA064960EA0F",
+    "ten": "Vịnh.skio",
+    "ngaymua": "2026-12-06",
+    "ngayhethan": "2027-04-05"
   }
 ]
