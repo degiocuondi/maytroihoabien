@@ -7930,5 +7930,11 @@
     "ten": "Vịnh.skip",
     "ngaymua": "2026-12-06",
     "ngayhethan": "2027-04-05"
+  },
+  {
+    "udid": "128D3E7D-075B-422F-BB6E-D8692ED39A0B",
+    "ten": "Cương",
+    "ngaymua": "2026-12-07",
+    "ngayhethan": "2027-02-05"
   }
 ]
