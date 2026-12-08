@@ -7942,5 +7942,11 @@
     "ten": "Viet Anh",
     "ngaymua": "2026-12-08",
     "ngayhethan": "2027-01-07"
+  },
+  {
+    "udid": "4FF9D52F-869E-43B6-B49E-04BC436DCEBC",
+    "ten": "Yen Bai.skip",
+    "ngaymua": "2026-12-08",
+    "ngayhethan": "2027-04-07"
   }
 ]
