@@ -7960,5 +7960,11 @@
     "ten": "Dũng",
     "ngaymua": "2026-12-08",
     "ngayhethan": "2027-01-07"
+  },
+  {
+    "udid": "760DBEEE-3CAA-4A44-88A3-EC15BE359772",
+    "ten": "Việt.skip",
+    "ngaymua": "2026-12-10",
+    "ngayhethan": "2027-01-09"
   }
 ]
