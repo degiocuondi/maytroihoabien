@@ -8038,5 +8038,11 @@
     "ten": "Bee.skip",
     "ngaymua": "2026-12-20",
     "ngayhethan": "2027-02-28"
+  },
+  {
+    "udid": "B84C9473-BD7E-4FEC-813B-3ECEB27596F6",
+    "ten": "VL",
+    "ngaymua": "2026-12-20",
+    "ngayhethan": "2027-01-19"
   }
 ]
