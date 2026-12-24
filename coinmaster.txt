@@ -7773,7 +7773,7 @@
     "udid": "4D5B5931-883F-4BE8-97F7-B232A5DF32AE",
     "ten": "Hiên.skip",
     "ngaymua": "2026-11-23",
-    "ngayhethan": "2026-12-23"
+    "ngayhethan": "2027-01-23"
   },
   {
     "udid": "D98DF045-BCD1-4B3F-A774-F3DD3935D30E",
