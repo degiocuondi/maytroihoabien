@@ -8074,5 +8074,11 @@
     "ten": "Huấn",
     "ngaymua": "2026-12-27",
     "ngayhethan": "2027-01-26"
+  },
+  {
+    "udid": "C34E946E-1EA8-457D-9D6E-AD54C630B98F",
+    "ten": "Mao Đài",
+    "ngaymua": "2026-12-27",
+    "ngayhethan": "2027-04-06"
   }
 ]
