@@ -8068,5 +8068,11 @@
     "ten": "Chiến",
     "ngaymua": "2026-12-25",
     "ngayhethan": "2027-01-24"
+  },
+  {
+    "udid": "BE007A00-BAA9-44A0-9E8F-0A174F77F268",
+    "ten": "Huấn",
+    "ngaymua": "2026-12-27",
+    "ngayhethan": "2027-01-26"
   }
 ]
